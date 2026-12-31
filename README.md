@@ -1,8 +1,18 @@
-# 🍔 FastFood — PHP Puro
+# Bar Joana | Sistema de pedidos em PHP
+
+Projeto educacional de cardápio e pedidos em PHP puro, com interfaces de cliente e administração em modo demonstrativo.
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+## Destaques do projeto
+
+- Cardápio, carrinho, histórico e detalhes de pedido.
+- Telas de login, cadastro, perfil e gestão de vendas.
+- Componentes reutilizáveis e estrutura preparada para evolução com banco de dados.
 
 Projeto de cardápio/pedidos com **PHP puro**, organizado para **reaproveitar componentes** (header, footer, cards) e permitir rodar **DEMO estática** para aulas e apresentações, ou **modo dinâmico** (com banco e sessões) quando necessário.
 
-## ▶️ Como rodar (DEV)
+## Executar localmente
 
 1) Tenha o PHP instalado.  
 2) Na **raiz do projeto**, rode:
@@ -17,7 +27,7 @@ php -S localhost:3000 -t public
 
 ---
 
-## 🗂️ Estrutura de Pastas (sugerida)
+## Estrutura de pastas (sugerida)
 
 ```
 fastfood/
@@ -68,7 +78,7 @@ fastfood/
 
 ---
 
-## 🧰 Modos de Execução
+## Modos de execução
 
 ### 1) DEMO Estático (para aula/apresentação)
 - As páginas **não** processam POST, não consultam DB e não dependem de sessão.
@@ -95,6 +105,10 @@ if ($conn->connect_error) {
 > Obs.: No modo dinâmico, reative também as validações/guards em cada página.
 
 
-## 📄 Licença
+## Uso
 
 Uso educacional. Faça bom proveito nas suas adaptações.
+
+---
+
+Desenvolvido por [Pedro Joaquim](https://github.com/pedro-joaquim244).
